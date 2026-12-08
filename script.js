@@ -15,10 +15,10 @@ profile.textContent =
 console.log(typeof studentName, typeof completedLessons, typeof isLearning);
 
 let points = 0;
-const pointText = document.querySelector("#pointText");
-const pointBtn = document.querySelector("#pointBtn");
+const pointsText = document.querySelector("#pointsText");
+const pointsBtn = document.querySelector("#pointsBtn");
 function earnPoints() {
   points += 5;
-  pointText.textContent = "Points: " + points;
+  pointsText.textContent = "Points: " + points;
 }
 pointsBtn.addEventListener("click", earnPoints);
