@@ -36,3 +36,17 @@ input {
   background: #d4edff;
   border: 1px solid #8abce0;
 }
+
+#firstNum,
+#secondNum {
+  width: 85px;
+  margin: 5px;
+}
+
+#scoreResult {
+  font-weight: bold;
+}
+
+#skillList li {
+  margin: 6px 0;
+}
